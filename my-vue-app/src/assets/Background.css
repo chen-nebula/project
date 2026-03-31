@@ -1,0 +1,12 @@
+/* 1. 整体背景与重置 */
+.app-container {
+  min-height: 100vh;
+  /* min-width: 100vw; */
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  /* 柔和的渐变背景色 */
+  background: radial-gradient(circle at 20% 30%, #d7d5f7 10%, #e9debc 60%, #b9e4e2 100%);
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: #333;
+}
