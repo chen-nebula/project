@@ -65,6 +65,12 @@ const copyEmail = async () => {
   gap: 12px;
   padding: 0 20px;
   
+  left: -30px;
+  top: 530px;
+  width: 250px;
+  height: 150px;
+  justify-content: center;
+  
   /* ====== 消除外部卡片背景和边框 ====== */
   background: transparent !important;
   backdrop-filter: none !important;
@@ -74,10 +80,10 @@ const copyEmail = async () => {
 }
 
 /* 取消外层卡片的悬浮特效，只保留按钮自己本身的动态 */
-.social-card:hover {
-  transform: none !important;
-  box-shadow: none !important;
-}
+/* .social-card:hover {
+  transform: none ;
+  box-shadow: none ;
+} */
 
 .social-btn {
   display: grid;
@@ -134,6 +140,7 @@ const copyEmail = async () => {
 /* 因为用Teleport传到了body下，不属于当前组件DOM树内 */
 </style>
 
+
 <style>
 /* 写在一个没加 scoped 的 style 里面，以确保作用到 body 上的 Teleport 元素 */
 .toast-message {
@@ -164,4 +171,6 @@ const copyEmail = async () => {
   opacity: 0;
   transform: translateY(30px);
 }
+
+
 </style>

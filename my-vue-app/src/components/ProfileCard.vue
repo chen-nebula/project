@@ -51,6 +51,12 @@ onMounted(() => {
   text-align: center;
   gap: 12px;
   padding: 30px;
+  left: 340px;
+  top: 170px;
+  width: 250px;
+  height: 270px;
+  align-items: center;
+  justify-content: center;
 }
 
 .avatar-wrapper {

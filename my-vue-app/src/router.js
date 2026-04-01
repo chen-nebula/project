@@ -1,10 +1,12 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from './views/HomeView.vue'
 import PhotoWall from './views/PhotoWall.vue'
+import TimerView from './views/TimerView.vue'
 
 const routes = [
   { path: '/', component: HomeView },
   { path: '/photowall', component: PhotoWall },
+  { path: '/timer', component: TimerView },
 ]
 
 const router = createRouter({

@@ -24,6 +24,11 @@ const goToPhotoWall = () => {
   place-items: center; /* 让作为子元素的 img 在卡片内水平和垂直居中 */
   overflow: hidden;    /* 防止图片外溢 */
   align-items: start; /* 让图片靠上对齐，留出下方空间 */
+  left: 265px; /* 留出 20px 间距 */
+  top: 530px;
+  width: 300px;
+  height: 150px;
+  justify-content: center;
 }
 
 .placeholder-img {

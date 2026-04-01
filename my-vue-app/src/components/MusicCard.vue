@@ -131,4 +131,10 @@ const seek = (event) => {
   border-radius: 3px;
   transition: width 0.3s ease;
 }
+.music-card {
+  left: 340px;
+  top: 10px;
+  width: 490px;
+  height: 105px;
+}
 </style>

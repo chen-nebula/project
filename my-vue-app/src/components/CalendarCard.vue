@@ -52,7 +52,8 @@ const daysInMonth = new Date(year, month, 0).getDate()
 	text-align: center;
 	font-size: 0.9rem;
 	margin-top: 30px;
-	margin-left: 20px;
+	margin-left: 10px;
+	margin-right: 10px;
 }
 
 .calendar-card{
@@ -82,5 +83,12 @@ flex-direction: column;
 	margin: 0 auto;
 }
 
+.calendar-card {
+  left: 690px;
+  top: 170px;
+  width: 270px;
+  height: 300px;
+  align-items: start;
+}
 
 </style>

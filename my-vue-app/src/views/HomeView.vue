@@ -60,65 +60,6 @@ import MusicCard from '../components/MusicCard.vue'
   box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.08);
 }
 
-/* 4. 具体卡片的位置和大小排版 */
-.nav-card {
-  left: 0;
-  top: 50px;
-  width: 250px;
-  height: 400px; 
-}
-
-.gallery-card {
-  left: 265px; /* 留出 20px 间距 */
-  top: 530px;
-  width: 300px;
-  height: 150px;
-  align-items: center;
-  justify-content: center;
-}
-
-.clock-card {
-  left: 610px;
-  top: 530px;
-  width: 410px;
-  height: 150px;
-  align-items: center;
-  justify-content: center;
-}
-
-.profile-card {
-  left: 340px;
-  top: 170px;
-  width: 250px;
-  height: 270px;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-.calendar-card {
-  left: 690px;
-  top: 170px;
-  width: 270px;
-  height: 300px;
-}
-
-.music-card {
-  left: 340px;
-  top: 10px;
-  width: 490px;
-  height: 105px;
-}
-
-.social-card {
-  left: -30px;
-  top: 530px;
-  width: 250px;
-  height: 150px;
-  justify-content: center;
-  align-items: center;
-}
-
 .calendar-outer {
 	background: #ecf1ed; /* 最外层浅绿背景（和你截图底色一致） */
 	padding: 12px; /* 这就是“白边”的宽度 */

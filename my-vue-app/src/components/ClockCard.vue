@@ -1,5 +1,5 @@
 <template>
-  <section class="glass-card clock-card">
+  <section class="glass-card clock-card" @click="goToTimer" style="cursor: pointer;">
     <div class="clock-screen">
       <div class="digital-clock">
         <!-- 【核心修复】将每个字符单独分离对齐，防止数字“1”挤压后续长度 -->
@@ -7,7 +7,7 @@
           <!-- 底图占位：动态判断，冒号处就是冒号，其余用 '8' 撑满宽度 -->
           <span class="bg">{{ char === ':' || char === ' ' ? ':' : '8' }}</span>
           <!-- 实际点亮的字符 -->
-          <span class="fg" :class="{ 'blink-space': char === ' ' }">{{ char }}</span>
+          <span class="fg" :class="{ 'digit-one': char === '1' }">{{ char }}</span>
         </div>
       </div>
     </div>
@@ -16,6 +16,12 @@
 
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
+import { useRouter } from 'vue-router'
+
+const router = useRouter()
+const goToTimer = () => {
+  router.push('/timer')
+}
 
 const currentTime = ref('00:00')
 let timer = null
@@ -55,7 +61,12 @@ onUnmounted(() => clearInterval(timer))
   display: flex !important;
   align-items: center;
   justify-content: center;
-
+  left: 610px;
+  top: 530px;
+  width: 410px;
+  height: 150px;
+  align-items: center;
+  justify-content: center;
   /* 实物闹钟外壳边缘 */
   background: #fbfdfc !important; /* 外壳是微暖的白色 */
   border-radius: 36px !important; /* 更明显的圆角 */
@@ -110,5 +121,9 @@ onUnmounted(() => clearInterval(timer))
   /* 灵魂微调：真实数码管中，窄字符(如 1) 是点亮右侧管脚。靠右对齐恰好吻合 */
   right: 0; 
   white-space: pre; 
+}
+
+.fg.digit-one {
+  right: -0.04em;
 }
 </style>

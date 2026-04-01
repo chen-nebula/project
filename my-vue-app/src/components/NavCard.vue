@@ -36,6 +36,10 @@
   padding: 24px;
   display: grid;
   align-content: start;
+  left: 0;
+  top: 50px;
+  width: 250px;
+  height: 400px; 
 }
 
 .user-info {
